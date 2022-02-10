@@ -5,6 +5,7 @@ Noah MP baseline runs for developer
 
 (1) download the ufs version used for those baseline runs
 
+
 % git clone https://github.com/HelinWei-NOAA/ufs-weather-model ufs-weather-model
 % cd ufs-weather-model
 % git checkout noahmp_baseline
@@ -14,7 +15,7 @@ Noah MP baseline runs for developer
 
 (3) baseline runs we have and you can use to compare your own tests
 
-
+control
 control_noahmp
 control_c384
 control_noahmp_c384
