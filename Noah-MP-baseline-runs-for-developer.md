@@ -26,3 +26,6 @@ control_noahmp_debug
 regional_debug
 regional_noahmp_debug
 
+Results, input.nml and joblog files can be found from /scratch1/NCEPDEV/global/Helin.Wei/noahmp_baselines
+
+The corresponding suite used for the different baseline can be found in tests/rt.conf.noahmp
