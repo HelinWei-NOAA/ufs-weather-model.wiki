@@ -10,7 +10,6 @@ Noah MP baseline runs for developers
 % cd ufs-weather-model
 % git checkout noahmp_baseline
 % git submodule update --init --recursive
-
 (2) modify the code and edit tests/rt.conf to have tests you want and use rt.sh -l rt.conf to submit the job
 
 (3) baseline runs we have and you can use to compare your own tests
